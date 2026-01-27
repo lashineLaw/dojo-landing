@@ -1,0 +1,6 @@
+export { SearchBar } from './SearchBar'
+export { SearchResults } from './SearchResults'
+export { SearchPage } from './SearchPage'
+export { HighlightedText } from './HighlightedText'
+export { SearchAnalyticsPanel } from './SearchAnalyticsPanel'
+export { SearchTrendsCharts } from './SearchTrendsCharts'
